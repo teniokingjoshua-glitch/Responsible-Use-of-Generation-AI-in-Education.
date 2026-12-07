@@ -1,0 +1,453 @@
+/* Global Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f5ef;
+  color: #333333;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Header & Navigation */
+.site-header {
+  background-color: #132948;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-bottom: 1px solid #0e1f38;
+}
+
+.header-container {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 10px;
+}
+
+.brand-logo {
+  height: 44px;
+  width: auto;
+  border-radius: 50%;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  color: #eab95c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.2px;
+}
+
+.brand-subtitle {
+  color: #ffffff;
+  font-size: 8.5px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #eab95c;
+}
+
+/* Hero Section (Home Page) */
+.hero-section {
+  background-color: #193458;
+  color: #ffffff;
+  text-align: center;
+  padding: 55px 20px 60px;
+}
+
+.hero-container {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.25;
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+.hero-title span.highlight {
+  color: #eab95c;
+}
+
+.hero-lead {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #e6ecf5;
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+
+.hero-image-wrapper {
+  margin: 0 auto 26px;
+  max-width: 420px;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  display: block;
+}
+
+.hero-callout-box {
+  background-color: #fdf5e2;
+  color: #3a3a3a;
+  border: 1.5px solid #e2be6f;
+  border-radius: 10px;
+  padding: 24px 30px;
+  max-width: 640px;
+  margin: 0 auto 28px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #eab95c;
+  color: #132948;
+  font-weight: bold;
+  font-size: 12.5px;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #dfa944;
+}
+
+/* Content Sections */
+.content-section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 50px 20px 60px;
+  text-align: center;
+}
+
+.section-heading {
+  color: #193458;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-subtext {
+  color: #555555;
+  font-size: 12px;
+  max-width: 660px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* Warm Cream Boxes (Objectives & Mission) */
+.cream-box {
+  background-color: #fdf5e2;
+  border: 1px solid #e3c173;
+  border-radius: 10px;
+  max-width: 640px;
+  margin: 0 auto 22px;
+  padding: 24px 32px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.cream-box h3 {
+  color: #193458;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.objectives-list {
+  list-style: none;
+  font-size: 12px;
+  color: #3d3d3d;
+  line-height: 2.1;
+}
+
+.mission-text {
+  font-size: 12px;
+  color: #3d3d3d;
+  line-height: 1.65;
+  text-align: left;
+}
+
+/* Main Content Intro Blocks */
+.subsection-block {
+  max-width: 660px;
+  margin: 0 auto 36px;
+}
+
+.subsection-heading {
+  color: #193458;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.subsection-text {
+  color: #555555;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* 3-Column Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 780px;
+  margin: 0 auto 48px;
+  text-align: left;
+}
+
+.info-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 22px 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eceae2;
+}
+
+.info-card h4 {
+  color: #b88428;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  color: #4a4a4a;
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+/* Video Resource Cards */
+.video-card {
+  background-color: #ffffff;
+  border: 1px solid #d5e2f0;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tag-pill {
+  display: inline-block;
+  background-color: #f3f7fc;
+  color: #193458;
+  border: 1px solid #c5d7eb;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 10px;
+  font-weight: bold;
+  margin-bottom: 14px;
+  align-self: flex-start;
+}
+
+.video-card h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #132948;
+  font-size: 14.5px;
+  font-weight: bold;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.video-card p {
+  color: #555555;
+  font-size: 11px;
+  line-height: 1.55;
+  margin-bottom: 16px;
+}
+
+.youtube-link {
+  color: #193458;
+  font-size: 11.5px;
+  font-weight: bold;
+  text-decoration: underline;
+  display: inline-block;
+}
+
+.youtube-link:hover {
+  color: #b88428;
+}
+
+/* AI Tools Cards */
+.tool-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 22px 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eceae2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tool-logo {
+  height: 30px;
+  width: auto;
+  margin-bottom: 10px;
+  object-fit: contain;
+}
+
+.tool-card h4 {
+  color: #b88428;
+  font-size: 13.5px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Dark Navy Remember Banner */
+.remember-banner {
+  background-color: #132948;
+  color: #ffffff;
+  border-radius: 10px;
+  max-width: 640px;
+  margin: 10px auto 50px;
+  padding: 26px 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.remember-banner h3 {
+  color: #eab95c;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.remember-banner p {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #f0f4f8;
+}
+
+/* Faith in the Digital Age Featured Card */
+.faith-card {
+  background-color: #fdf5e2;
+  border: 1px solid #e3c173;
+  border-radius: 10px;
+  max-width: 440px;
+  margin: 22px auto 18px;
+  padding: 22px 24px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.faith-card .tag-pill {
+  background-color: #f3f7fc;
+  margin-bottom: 14px;
+}
+
+.faith-card h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #132948;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.faith-card p {
+  color: #4a4a4a;
+  font-size: 11px;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.faith-closing-note {
+  color: #555555;
+  font-size: 11px;
+  max-width: 620px;
+  margin: 0 auto 18px;
+  line-height: 1.6;
+}
+
+.faith-quote {
+  color: #b88428;
+  font-size: 12.5px;
+  font-weight: bold;
+  line-height: 1.6;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #132948;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 20px;
+  font-size: 11.5px;
+  line-height: 1.9;
+}
+
+.footer-gold {
+  color: #eab95c;
+  font-weight: bold;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+}
